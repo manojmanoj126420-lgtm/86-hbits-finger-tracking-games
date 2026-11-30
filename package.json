@@ -1,0 +1,10 @@
+{
+  "name": "arcade-86-hand-tracking",
+  "version": "1.0.0",
+  "private": true,
+  "description": "86-BIT ARCADE with MediaPipe hand and finger tracking, 6 playable mini-games, and Air Canvas 86 studio.",
+  "scripts": {
+    "dev": "npx serve .",
+    "deploy": "npx vercel --prod"
+  }
+}
